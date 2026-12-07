@@ -32,42 +32,28 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_openai import ChatOpenAI
 
-
-
 if not os.getenv("OPENAI_API_KEY"):
     os.environ["OPENAI_API_KEY"] = getpass("Enter your OpenAI API key: ")
-
-
 
 prompt = ChatPromptTemplate.from_template(
     "Explain {topic} in simple English for {audience}. "
     "Give a short explanation and one practical example."
 )
 
-
-
 model = ChatOpenAI(model="gpt-4.1-mini", temperature=0)
-
-
 
 output_parser = StrOutputParser()
 
-
-
 chain = prompt | model | output_parser
-
-
 
 result = chain.invoke({
     "topic": "BTS",
     "audience": "ARMY"
 })
 
-
 # Step 7: Display the result
 print("LCEL OUTPUT:")
 print(result)
-
 
 ```
 
