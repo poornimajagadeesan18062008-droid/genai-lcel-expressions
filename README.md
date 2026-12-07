@@ -81,3 +81,8 @@ print(result)
 
 ### RESULT:
 Thus, the LangChain Expression Language (LCEL) expression was designed and implemented successfully.
+
+<img width="1920" height="1080" alt="Screenshot (210)" src="https://github.com/user-attachments/assets/3e54ccae-52fa-4169-8e38-84dad8e2347e" />
+
+<img width="1920" height="1080" alt="Screenshot (211)" src="https://github.com/user-attachments/assets/2c361cc6-e6b5-4ee9-9111-9afb0c0064ee" />
+
